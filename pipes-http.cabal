@@ -23,6 +23,6 @@ Library
         bytestring       >= 0.9.2.1 && < 0.13,
         pipes            >= 4.0     && < 4.4 ,
         http-client      >= 0.2     && < 0.8 ,
-        http-client-tls                < 0.4
+        http-client-tls                < 0.5
     Exposed-Modules: Pipes.HTTP
     GHC-Options: -Wall
